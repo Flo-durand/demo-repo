@@ -12,8 +12,12 @@ some texst
 
 ## last test
 
-its me!
+don't go
 
 ## work
 
 test
+
+## local dev
+
+1. onpen index.html
